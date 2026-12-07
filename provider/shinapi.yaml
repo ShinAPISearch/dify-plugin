@@ -1,0 +1,31 @@
+identity:
+  author: shinapi
+  name: shinapi
+  label:
+    en_US: ShinAPI
+    ja_JP: ShinAPI
+  description:
+    en_US: Search Japanese web pages. Returns passages with their publisher, URL and credit line.
+    ja_JP: 日本語のウェブページを検索し、文章を発行元・URL・クレジット表記とともに返します。
+  icon: icon.svg
+  tags:
+    - search
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: API key
+      ja_JP: APIキー
+    placeholder:
+      en_US: shin_...
+      ja_JP: shin_...
+    help:
+      en_US: Get a key from the ShinAPI console
+      ja_JP: ShinAPIのコンソールでキーを発行します
+    url: https://console.shinapi.com
+tools:
+  - tools/search.yaml
+extra:
+  python:
+    source: provider/shinapi.py

@@ -1,0 +1,83 @@
+identity:
+  name: search
+  author: shinapi
+  label:
+    en_US: Search Japanese sites
+    ja_JP: 日本語サイトを検索
+description:
+  human:
+    en_US: Search Japanese web pages. Returns passages with their publisher, URL, dates and credit line.
+    ja_JP: 日本語のウェブページを検索し、文章を発行元・URL・日付・クレジット表記とともに返します。
+  llm: >-
+    Search Japanese web pages. Use for facts about Japan, or anything Japanese sources cover, that may be newer than
+    your training. Write the query in Japanese, whatever language the user asks in. Returns passages with their URLs.
+parameters:
+  - name: query
+    type: string
+    form: llm
+    required: true
+    label:
+      en_US: Query
+      ja_JP: 検索語
+    human_description:
+      en_US: The question or keywords, written in Japanese.
+      ja_JP: 日本語の質問またはキーワード。
+    llm_description: "Search query in Japanese. Translate the user's question; keep names such as NISA or iPhone as written."
+  - name: max_results
+    type: number
+    form: llm
+    required: false
+    default: 8
+    min: 1
+    max: 32
+    label:
+      en_US: Most passages
+      ja_JP: 最大件数
+    human_description:
+      en_US: The most passages to return.
+      ja_JP: 返す文章の最大件数。
+    llm_description: The most passages to return.
+  - name: include_domains
+    type: string
+    form: llm
+    required: false
+    label:
+      en_US: Sites to search alone
+      ja_JP: 検索するサイト
+    human_description:
+      en_US: Hosts such as nta.go.jp, separated by commas.
+      ja_JP: nta.go.jp のようなホスト名。複数はカンマ区切り。
+    llm_description: >-
+      Sites to search alone, each a host such as nta.go.jp: only passages of that host or of a host under it are
+      returned. A suffix many sites share, such as go.jp or co.jp, names no one site and is refused. Where a site holds
+      more passages than one search reads of it, the search says it is incomplete.
+      Separate several with commas.
+  - name: exclude_domains
+    type: string
+    form: llm
+    required: false
+    label:
+      en_US: Sites to leave out
+      ja_JP: 除外するサイト
+    human_description:
+      en_US: Hosts such as example.co.jp, separated by commas.
+      ja_JP: example.co.jp のようなホスト名。複数はカンマ区切り。
+    llm_description: >-
+      Sites to leave out, each a host such as example.co.jp: no passage of that host or of a host under it is returned.
+      Separate several with commas.
+  - name: exclude_text
+    type: string
+    form: llm
+    required: false
+    label:
+      en_US: Phrases to leave out
+      ja_JP: 除外する語句
+    human_description:
+      en_US: Phrases, separated by commas.
+      ja_JP: 語句。複数はカンマ区切り。
+    llm_description: >-
+      Phrases to leave out: no passage whose title or text holds one is returned, whatever its width or case.
+      Separate several with commas.
+extra:
+  python:
+    source: tools/search.py

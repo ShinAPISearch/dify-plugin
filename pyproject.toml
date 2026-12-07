@@ -1,0 +1,8 @@
+[project]
+name = "shinapi-dify"
+version = "0.1.0"
+description = "Search Japanese web pages, as a Dify tool. By ShinAPI."
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = ["Private :: Do Not Upload"]
+dependencies = ["dify_plugin>=0.11,<0.12", "shinapi>=0.1,<0.2"]
