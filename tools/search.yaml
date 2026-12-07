@@ -31,12 +31,12 @@ parameters:
     min: 1
     max: 32
     label:
-      en_US: Most passages
+      en_US: Most results
       ja_JP: 最大件数
     human_description:
-      en_US: The most passages to return.
-      ja_JP: 返す文章の最大件数。
-    llm_description: The most passages to return.
+      en_US: The most results to return, one a document.
+      ja_JP: 返す結果の最大件数。1件が1文書。
+    llm_description: The most results to return, one a document.
   - name: include_domains
     type: string
     form: llm

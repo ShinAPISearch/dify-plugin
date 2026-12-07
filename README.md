@@ -18,7 +18,7 @@ agent writes the query in Japanese and answers in the user's language, as the to
 | Parameter | |
 |---|---|
 | `query` | The question or keywords, written in Japanese. |
-| `max_results` | The most passages to return, 1 to 32; 8 when left out. |
+| `max_results` | The most results to return, one a document, 1 to 32; 8 when left out. |
 | `include_domains` | Hosts to search alone, such as `nta.go.jp`, separated by commas. |
 | `exclude_domains` | Hosts to leave out, such as `example.co.jp`, separated by commas. |
 | `exclude_text` | Phrases to leave out, separated by commas. |
@@ -32,8 +32,8 @@ The tool answers with ShinAPI's response as JSON, in the node's `json` output:
 - `hint`: `ask_in_japanese` where the query was a sentence in another language that found nothing, so it is asked again
   in Japanese; null otherwise.
 - `incomplete`: true when part of the index did not answer in time, so the search is worth asking again.
-- `results`: the passages, each with its `title`, `url`, `publisher`, `published_at`, `last_changed_at`, `licence`,
-  `attribution` and `text`.
+- `results`: one a document, each with its `title`, `url`, `publisher`, `published_at`, `last_changed_at`, `licence`,
+  `attribution`, its best passage as `text` and the next as `more_text`.
 
 The full reference is at [docs.shinapi.com](https://docs.shinapi.com).
 
