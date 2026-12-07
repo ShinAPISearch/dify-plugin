@@ -27,13 +27,11 @@ agent writes the query in Japanese and answers in the user's language, as the to
 
 The tool answers with ShinAPI's response as JSON, in the node's `json` output:
 
-- `outcome`: `answered`, `no_match_in_scope` (no passage answers the query as asked) or `out_of_scope` (the index holds
-  nothing on it, so a general search is the place to ask).
+- `results`: one a document, each with its `title`, `url`, `publisher`, `published_date`, `license`, `attribution`
+  and `content`, its passages that answer best apart by a line of `[...]`. None where nothing answers the query.
 - `hint`: `ask_in_japanese` where the query was a sentence in another language that found nothing, so it is asked again
   in Japanese; null otherwise.
 - `incomplete`: true when part of the index did not answer in time, so the search is worth asking again.
-- `results`: one a document, each with its `title`, `url`, `publisher`, `published_date`, `license`, `attribution`
-  and `content`, its passages that answer best apart by a line of `[...]`.
 
 The full reference is at [docs.shinapi.com](https://docs.shinapi.com).
 
