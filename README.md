@@ -32,8 +32,8 @@ The tool answers with ShinAPI's response as JSON, in the node's `json` output:
 - `hint`: `ask_in_japanese` where the query was a sentence in another language that found nothing, so it is asked again
   in Japanese; null otherwise.
 - `incomplete`: true when part of the index did not answer in time, so the search is worth asking again.
-- `results`: one a document, each with its `title`, `url`, `publisher`, `published_at`, `last_changed_at`, `licence`,
-  `attribution`, its best passage as `text` and the next as `more_text`.
+- `results`: one a document, each with its `title`, `url`, `publisher`, `published_date`, `license`, `attribution`
+  and `content`, its passages that answer best apart by a line of `[...]`.
 
 The full reference is at [docs.shinapi.com](https://docs.shinapi.com).
 
