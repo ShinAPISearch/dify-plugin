@@ -10,6 +10,8 @@ description:
   ja_JP: 日本語のウェブページを検索し、文章を発行元・URL・クレジット表記とともに返します。
 icon: icon.svg
 created_at: "2026-12-04T00:00:00Z"
+repo: https://github.com/ShinAPISearch/dify-plugin
+contact: support@shinapi.com
 resource:
   memory: 1048576
   permission: {}
