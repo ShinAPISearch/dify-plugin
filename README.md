@@ -1,7 +1,7 @@
 # ShinAPI for Dify
 
 Search Japanese web pages from a Dify agent, chatflow or workflow. Each result is a page's URL, with
-its publisher, its dates, a short excerpt and the credit line to show, so an answer can cite it.
+its publisher, its date and a short excerpt, so an answer can cite it.
 
 Only pages written in Japanese are indexed, so the query is written in Japanese. A user may ask in any language: the
 agent writes the query in Japanese and answers in the user's language, as the tool's description tells it.
@@ -27,7 +27,7 @@ agent writes the query in Japanese and answers in the user's language, as the to
 
 The tool answers with ShinAPI's response as JSON, in the node's `json` output:
 
-- `results`: one a document, each with its `title`, `url`, `publisher`, `published_date`, `license`, `attribution`
+- `results`: one a document, each with its `title`, `url`, `publisher`, `published_date`
   and `content`, a short excerpt. None where nothing answers the query.
 - `hint`: `ask_in_japanese` where the query was a sentence in another language that found nothing, so it is asked again
   in Japanese; null otherwise.

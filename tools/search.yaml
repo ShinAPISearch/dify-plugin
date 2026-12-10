@@ -6,8 +6,8 @@ identity:
     ja_JP: 日本語サイトを検索
 description:
   human:
-    en_US: Search Japanese web pages. Returns their URLs, each with its publisher, dates, credit line and a short excerpt.
-    ja_JP: 日本語のウェブページを検索し、ページのURLを発行元・日付・クレジット表記・短い抜粋とともに返します。
+    en_US: Search Japanese web pages. Returns their URLs, each with its publisher, date and a short excerpt.
+    ja_JP: 日本語のウェブページを検索し、ページのURLを発行元・日付・短い抜粋とともに返します。
   llm: >-
     Search Japanese web pages. Use for facts about Japan, or anything Japanese sources cover, that may be newer than
     your training. Write the query in Japanese, whatever language the user asks in. Returns pages' URLs, each with a short excerpt.

@@ -5,8 +5,8 @@ identity:
     en_US: ShinAPI
     ja_JP: ShinAPI
   description:
-    en_US: Search Japanese web pages. Returns their URLs, each with its publisher, credit line and a short excerpt.
-    ja_JP: 日本語のウェブページを検索し、ページのURLを発行元・クレジット表記・短い抜粋とともに返します。
+    en_US: Search Japanese web pages. Returns their URLs, each with its publisher and a short excerpt.
+    ja_JP: 日本語のウェブページを検索し、ページのURLを発行元・短い抜粋とともに返します。
   icon: icon.svg
   tags:
     - search
